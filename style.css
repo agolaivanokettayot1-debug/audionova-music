@@ -1,0 +1,25 @@
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at top,#6d28d9,#0f172a 60%);color:white;display:flex;justify-content:center}
+.app{width:min(430px,100%);padding:22px}
+header{display:flex;justify-content:space-between;align-items:center}
+button{border:0;border-radius:999px;padding:12px 18px;background:rgba(255,255,255,.14);color:white;cursor:pointer}
+button.active{background:white;color:#111}
+.toggle,.mode{display:flex;background:rgba(255,255,255,.12);border-radius:999px;padding:5px;margin:18px 0}
+.toggle button,.mode button{flex:1;background:transparent}
+.toggle button.active,.mode button.active{background:white;color:#111}
+.hidden{display:none!important}
+#cover{width:100%;aspect-ratio:1;object-fit:cover;border-radius:28px;box-shadow:0 25px 60px rgba(0,0,0,.5)}
+.song{display:flex;justify-content:space-between;align-items:center;margin-top:22px}
+.song h1{font-size:25px;margin:0}
+.song p{color:#cbd5e1;margin:6px 0}
+#like{font-size:24px;background:transparent}
+#like.liked{color:#f472b6}
+input[type=text],#ytInput{width:100%;padding:14px;border-radius:14px;border:0;margin-bottom:10px}
+#loadYt,#lyricsBtn,#downloadBtn{width:100%;margin-top:14px}
+#fileInput{width:100%;margin:16px 0}
+#seek{width:100%}
+.time{display:flex;justify-content:space-between;color:#cbd5e1}
+.controls{display:flex;justify-content:space-between;align-items:center;margin:22px 0}
+#play{width:74px;height:74px;border-radius:50%;background:white;color:#111;font-size:28px}
+#videoBox iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:20px;margin-bottom:18px}
+#lyrics{text-align:center;color:#e9d5ff;line-height:1.7}
