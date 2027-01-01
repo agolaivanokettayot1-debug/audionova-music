@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AudioNova</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+</head>
+<body>
+<div class="app">
+<header><span>‹</span><h2>Now Playing</h2><span>⋮</span></header>
+<div class="toggle">
+<button id="localBtn" class="active">Local</button>
+<button id="streamBtn">Stream</button>
+</div>
+<div id="streamBox" class="hidden">
+<input id="ytInput" placeholder="Paste YouTube link here">
+<div class="mode">
+<button id="audioMode" class="active">Audio</button>
+<button id="videoMode">Video</button>
+</div>
+<button id="loadYt">Load from YouTube</button>
+</div>
+<div id="videoBox" class="hidden"></div>
+<img id="cover" src="icon.svg" alt="cover">
+<div class="song">
+<div><h1 id="title">Midnight City Lights</h1><p id="artist">Luna Waves</p></div>
+<button id="like">♡</button>
+</div>
+<input type="file" id="fileInput" accept="audio/*" multiple>
+<audio id="audio"></audio>
+<input type="range" id="seek" value="0" min="0" max="100">
+<div class="time"><span id="current">0:00</span><span id="duration">0:00</span></div>
+<div class="controls">
+<button id="shuffle">⇄</button>
+<button id="prev">⏮</button>
+<button id="play">▶</button>
+<button id="next">⏭</button>
+<button id="repeat">↻</button>
+</div>
+<button id="lyricsBtn">✦ AI Synced Lyrics</button>
+<p id="lyrics" class="hidden">Lyrics will appear here line by line.</p>
+<button id="downloadBtn">Download Audio Only</button>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
