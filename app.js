@@ -63,3 +63,6 @@ document.getElementById('lyricsBtn').onclick=()=>document.getElementById('lyrics
 document.getElementById('downloadBtn').onclick=()=>{
 alert('Download server not connected yet. This is step 2.');
 };
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
